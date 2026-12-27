@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Hunklane · Diff review</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#123d37"/><path d="M9 27V9m18 18V9M9 24c0-11 18-1 18-12" stroke="#acff97" stroke-width="4.5"/></svg>Hunklane</div>
+<span id="local"></span><button id="lang"></button><button id="save"></button><button class="primary" id="open"></button>
+</div></header>
+<main class="wrap">
+<section class="intro"><div><div class="title"><h1 id="heading"></h1><span id="mode"></span></div><p id="summary"></p></div>
+<div id="flow"></div></section>
+<div class="workspace">
+<aside><div class="asideHead"><strong id="fileTitle"></strong><span id="count"></span></div>
+<nav id="filters"></nav><div id="list"></div>
+<div class="progress"><div><span id="progress"></span><b id="percent"></b></div><progress id="meter" max="1" value="0"></progress></div></aside>
+<article id="detail"><div id="pathbar"></div><div id="panes"></div><div id="review"><label for="decision" id="label"></label><select id="decision"></select><input maxlength="500" id="note"><button id="next" class="primary"></button></div></article>
+</div>
+<footer><span id="tip"></span><button id="demo"></button></footer>
+</main>
+<dialog id="importBox"><div class="dialogTitle"><h2 id="importTitle"></h2><button id="close" aria-label="Close">×</button></div><p id="instructions"></p>
+<code>git diff --no-color --no-renames &lt;base&gt; --</code>
+<div class="inputs"></div><div id="error" role="alert"></div>
+<div class="dialogBottom"><span id="reset"></span><button class="primary" id="compare"></button></div></dialog>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body></html>
