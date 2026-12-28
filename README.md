@@ -1,10 +1,18 @@
 # Hunklane
 
-[简体中文](README.zh-CN.md) · Local review for two parallel Git worktrees
+**See where two coding agents edited the same lines before merging their branches.**
 
-Two agents both edited config.ts. Did they touch the same timeout, or did they just change nearby settings? Open **index.html** offline. In the built-in example, select the two overlapping files, compare line 18, record a decision and use **Export** to download a Markdown handoff. No account, server or package install required.
+[Download Hunklane.html](https://github.com/ww706/hunklane/releases/latest/download/Hunklane.html) · [简体中文](README.zh-CN.md) · [Report a problem](https://github.com/ww706/hunklane/issues/new) · [MIT](LICENSE)
 
-![Sample showing edits to one timeout](preview.png)
+Compare two Git worktrees or paste two patches from the same base. Hunklane runs offline, highlights overlapping edits and turns your review decisions into a Markdown checklist. No account, model key or package installation needed.
+
+![Two agents change the same timeout on line 18 to different values](preview.png)
+
+## Try it in 30 seconds
+
+1. Open the downloaded HTML file in your browser. From a source ZIP, extract all files and open **index.html**.
+2. Choose **Inspect** in the sample. Of six changed files, three are shared but only two have overlapping edits. In **config.ts**, both sides replace the 3000 ms timeout on line 18. A wants 8000 ms and B wants 5000 ms.
+3. Select **Combine manually**, add a note about the retry budget and click **Export**. The Markdown file includes your decision and note, without the source diff.
 
 ## Use real worktrees
 
@@ -36,3 +44,5 @@ The browser cannot verify a pasted patch's base. Use standard Git headers. Combi
 Report a minimal synthetic pair of diffs, expected base coordinates and observed result. Do not include private logs or code. Add a regression test for parser changes.
 
 Inspired by the local worktree and diff-review workflow in [cc-haha](https://github.com/NanmiCoder/cc-haha). Independent implementation with Codex assistance. No upstream code or assets included.
+
+Rebuild the offline HTML with `node build.js`. The file is written to the current directory. [MIT license](LICENSE).
