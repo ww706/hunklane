@@ -2,7 +2,7 @@
 
 **See where two coding agents edited the same lines before merging their branches.**
 
-[Download Hunklane.html](https://github.com/ww706/hunklane/releases/latest/download/Hunklane.html) · [简体中文](README.zh-CN.md) · [Report a problem](https://github.com/ww706/hunklane/issues/new) · [MIT](LICENSE)
+[Try the live demo](https://ww706.github.io/hunklane/) · [Download Hunklane.html](https://github.com/ww706/hunklane/releases/latest/download/Hunklane.html) · [简体中文](README.zh-CN.md) · [Report a problem](https://github.com/ww706/hunklane/issues/new) · [MIT](LICENSE)
 
 Compare two Git worktrees or paste two patches from the same base. Hunklane runs offline, highlights overlapping edits and turns your review decisions into a Markdown checklist. No account, model key or package installation needed.
 
@@ -10,7 +10,7 @@ Compare two Git worktrees or paste two patches from the same base. Hunklane runs
 
 ## Try it in 30 seconds
 
-1. Open the downloaded HTML file in your browser. From a source ZIP, extract all files and open **index.html**.
+1. Open the live demo to try the sample without downloading anything. For private code, download Hunklane.html and open it offline. From a source ZIP, extract all files and open **index.html**.
 2. Choose **Inspect** in the sample. Of six changed files, three are shared but only two have overlapping edits. In **config.ts**, both sides replace the 3000 ms timeout on line 18. A wants 8000 ms and B wants 5000 ms.
 3. Select **Combine manually**, add a note about the retry budget and click **Export**. The Markdown file includes your decision and note, without the source diff.
 

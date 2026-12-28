@@ -2,7 +2,7 @@
 
 **两个编程助手同时改代码？合并前，先看它们改到了哪些相同的行。**
 
-[下载单文件版](https://github.com/ww706/hunklane/releases/latest/download/Hunklane.html) · [English](README.md) · [反馈问题](https://github.com/ww706/hunklane/issues/new) · [MIT 许可证](LICENSE)
+[在线试用合成示例](https://ww706.github.io/hunklane/) · [下载单文件版](https://github.com/ww706/hunklane/releases/latest/download/Hunklane.html) · [English](README.md) · [反馈问题](https://github.com/ww706/hunklane/issues/new) · [MIT 许可证](LICENSE)
 
 可以直接对比两棵 Git 工作树，也可以粘贴两份基于同一提交生成的补丁。所有分析都在本机完成，无需账号、模型密钥或联网。
 
@@ -10,7 +10,7 @@
 
 ## 30 秒试用
 
-1. 下载 Hunklane.html，双击打开。如果下载的是源码压缩包，请完整解压后打开 index.html。
+1. 打开在线示例即可试用，无需下载。审阅私有代码时，建议先下载 Hunklane.html，断网后双击打开。如果下载的是源码压缩包，请完整解压后打开 index.html。
 2. 在内置合成示例中点击「需关注」。6 个文件里有 3 个双方都改了，只有 2 个改到了同一位置。打开 config.ts，第 18 行原来的 3000 毫秒，A 改成了 8000，B 改成了 5000。
 3. 选择「手动整合」，备注「确认重试总时长」，点击「导出清单」。Markdown 中能看到你的决定和备注，不含原始代码差异。
 
